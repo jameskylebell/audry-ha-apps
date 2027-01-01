@@ -1,5 +1,10 @@
 # AudScan release history
 
+
+## 0.5.0-dev.2
+
+- Add offline migration for closed trips with verified archive records. Leave capture and archive disabled during import.
+
 ## 0.5.0-dev.1
 
 - Canonical AudScan identity, configurable GPSD hostname, installation policy separated from image contents and versioned amd64 distribution.
