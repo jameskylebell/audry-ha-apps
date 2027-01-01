@@ -1,0 +1,25 @@
+name: Audry GPSD
+description: Local USB GNSS data service with supervised recovery
+version: "0.3.0-dev.3"
+stage: experimental
+image: ghcr.io/jameskylebell/audry-gpsd
+url: https://github.com/jameskylebell/audry-ha-apps/tree/main/audry_gpsd
+slug: audry_gpsd
+arch:
+  - amd64
+init: true
+startup: services
+boot: auto
+host_network: false
+uart: true
+udev: true
+options:
+  device: ""
+  baud: 4800
+schema:
+  device: str
+  baud: int(1200,115200)
+map:
+  - addon_config:rw
+backup_exclude:
+  - automatic/*
