@@ -1,6 +1,6 @@
 name: AudScan
 slug: audscan
-version: "0.5.0-dev.1"
+version: "0.5.0-dev.2"
 description: Automatic local GPS and CAN recording, routes, stops, telemetry and trip library
 arch: [amd64]
 startup: application

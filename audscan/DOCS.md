@@ -13,3 +13,7 @@ Install **AudScan** from the approved Home Assistant repository on amd64. Leave 
 - For later versions use the native Home Assistant update interface in an approved parked maintenance window. Preserve a verified backup. Do not uninstall an earlier app or its data during identity migration.
 
 Motion indications, estimates and notifications cannot establish safe travel. Always check the vehicle independently.
+
+## Offline import
+
+With the app stopped, use the commissioned migration tool to stage a private snapshot named migration in the app configuration folder. This requires the protected site profile. Keep live acquisition, recording and archive disabled. Start once and check the log for the verified trip and sample counts. Compare with the source backup. While staged, editing and live startup are blocked. An existing destination must match byte for byte. Stop and remove only the verified staging file before enabling normal operation. Keep the original app stopped during handover and retain its data for recovery.
