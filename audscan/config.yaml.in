@@ -1,0 +1,53 @@
+name: AudScan
+slug: audscan
+version: "0.5.0-dev.1"
+description: Automatic local GPS and CAN recording, routes, stops, telemetry and trip library
+arch: [amd64]
+startup: application
+boot: manual
+init: false
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:map-marker-path
+host_network: false
+map:
+  - type: addon_config
+    read_only: true
+homeassistant_api: true
+image: ghcr.io/jameskylebell/audscan
+options:
+  sample_once: false
+  qualification_mode: false
+  dav_diagnostic: false
+  tls_diagnostic: false
+  live_enabled: false
+  engine_capture: false
+  recording_enabled: false
+  synthetic_enabled: false
+  gpsd_host: ""
+  device: ""
+  coach_entity: ""
+  travel_state: ""
+  stationary_state: ""
+  chassis_entity: ""
+  source: 0
+  archive_enabled: false
+  archive_trial_id: ""
+schema:
+  sample_once: bool?
+  qualification_mode: bool?
+  dav_diagnostic: bool?
+  tls_diagnostic: bool?
+  live_enabled: bool
+  engine_capture: bool
+  recording_enabled: bool
+  synthetic_enabled: bool
+  gpsd_host: str
+  device: str
+  coach_entity: str
+  travel_state: str
+  stationary_state: str
+  chassis_entity: str
+  source: int(0,253)
+  archive_enabled: bool
+  archive_trial_id: str
